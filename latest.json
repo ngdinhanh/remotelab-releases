@@ -1,33 +1,33 @@
 {
-  "version": "2.2.7",
-  "releasedAt": "2026-12-14T04:31:46.184Z",
+  "version": "2.3.0",
+  "releasedAt": "2026-12-17T10:45:51.724Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 12600320,
-  "sizeMB": "12.0 MB",
-  "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.7/RemoteLab-Setup.exe",
+  "sizeBytes": 15966720,
+  "sizeMB": "15.2 MB",
+  "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
-      "sizeBytes": 12600320,
-      "sizeMB": "12.0 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.7/RemoteLab-Setup.exe"
+      "sizeBytes": 15966720,
+      "sizeMB": "15.2 MB",
+      "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 17140141,
-      "sizeMB": "16.3 MB",
-      "downloadUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.7/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/pendragonIV/remotelab-releases/releases/download/v2.2.7/RemoteLab-macOS-universal.tar.gz",
+      "sizeBytes": 18501362,
+      "sizeMB": "17.6 MB",
+      "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Hỗ trợ đăng nhập và giữ đồng bộ nhiều tài khoản Google cùng lúc trên cả Windows và macOS (bấm \"+ Thêm tài khoản\" trong Cài đặt).",
-    "Tự động gộp danh sách máy tính của tất cả các tài khoản đã đăng nhập để kết nối 1 chạm mà không cần đăng xuất qua lại.",
-    "Khi liên kết thêm tài khoản phụ, ứng dụng tự động chia sẻ quyền truy cập máy tính hiện tại cho Gmail đó giống như chia sẻ bình thường.",
-    "Hỗ trợ chuyển nhanh tài khoản chính hoặc đăng xuất riêng từng tài khoản ngay trong màn hình Cài đặt."
+    "Nâng cấp toàn diện độ mượt hình ảnh, giữ màu sắc chuẩn trên màn hình HDR và truyền âm thanh từ xa rõ nét, nhẹ mạng hơn trên cả Windows, macOS và trình duyệt Web.",
+    "Hỗ trợ tự khớp độ phân giải theo màn hình đang xem (tự khôi phục lại như cũ khi ngắt kết nối), bật nhanh màn hình ảo và điều khiển được ngay cả ở màn hình khóa trên cả Windows lẫn macOS.",
+    "Kéo thả tệp thông minh trực tiếp vào thư mục, màn hình Desktop hoặc ứng dụng đang mở mà không làm giật hình, đồng thời hỗ trợ đánh thức máy tính đang ngủ từ xa.",
+    "Con trỏ chuột sắc nét theo chuẩn hệ điều hành cùng thao tác cảm ứng trên điện thoại tự nhiên hơn (giữ để kéo thả, cụm nút chuột nổi và thanh phím tắt nhanh)."
   ]
 }
