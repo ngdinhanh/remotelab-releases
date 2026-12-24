@@ -1,33 +1,33 @@
 {
-  "version": "2.3.0",
-  "releasedAt": "2026-12-17T10:45:51.724Z",
+  "version": "2.3.1",
+  "releasedAt": "2026-12-24T05:19:30.656Z",
   "fileName": "RemoteLab-Setup.exe",
-  "sizeBytes": 15966720,
-  "sizeMB": "15.2 MB",
-  "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-Setup.exe",
+  "sizeBytes": 16284672,
+  "sizeMB": "15.5 MB",
+  "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.1/RemoteLab-Setup.exe",
   "platforms": {
     "windows": {
       "fileName": "RemoteLab-Setup.exe",
-      "sizeBytes": 15966720,
-      "sizeMB": "15.2 MB",
-      "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-Setup.exe"
+      "sizeBytes": 16284672,
+      "sizeMB": "15.5 MB",
+      "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.1/RemoteLab-Setup.exe"
     },
     "ios": {
       "webUrl": "https://remote.assetlab.duckdns.org/"
     },
     "macos": {
       "fileName": "RemoteLab-macOS-universal.dmg",
-      "sizeBytes": 18501362,
-      "sizeMB": "17.6 MB",
-      "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-macOS-universal.dmg",
-      "updateUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.0/RemoteLab-macOS-universal.tar.gz",
+      "sizeBytes": 18576555,
+      "sizeMB": "17.7 MB",
+      "downloadUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.1/RemoteLab-macOS-universal.dmg",
+      "updateUrl": "https://github.com/ngdinhanh/remotelab-releases/releases/download/v2.3.1/RemoteLab-macOS-universal.tar.gz",
       "minOs": "13.0"
     }
   },
   "notes": [
-    "Nâng cấp toàn diện độ mượt hình ảnh, giữ màu sắc chuẩn trên màn hình HDR và truyền âm thanh từ xa rõ nét, nhẹ mạng hơn trên cả Windows, macOS và trình duyệt Web.",
-    "Hỗ trợ tự khớp độ phân giải theo màn hình đang xem (tự khôi phục lại như cũ khi ngắt kết nối), bật nhanh màn hình ảo và điều khiển được ngay cả ở màn hình khóa trên cả Windows lẫn macOS.",
-    "Kéo thả tệp thông minh trực tiếp vào thư mục, màn hình Desktop hoặc ứng dụng đang mở mà không làm giật hình, đồng thời hỗ trợ đánh thức máy tính đang ngủ từ xa.",
-    "Con trỏ chuột sắc nét theo chuẩn hệ điều hành cùng thao tác cảm ứng trên điện thoại tự nhiên hơn (giữ để kéo thả, cụm nút chuột nổi và thanh phím tắt nhanh)."
+    "Khắc phục triệt để lỗi kẹt hoặc nhầm nội dung khi sao chép/dán trên Windows, macOS và trình duyệt Web — hoàn toàn không ảnh hưởng tới việc copy/paste hằng ngày khi RemoteLab chạy nền.",
+    "Tối ưu chế độ Không cho máy ngủ thông minh: cho màn hình tự tắt khi không có người kết nối (với máy đã bật chế độ hỗ trợ màn hình khóa), tự bật sáng lại ngay khi kết nối tới và áp dụng tức thì khi bật/tắt cài đặt.",
+    "Ngăn cập nhật nền tự động làm gián đoạn cửa sổ đang điều khiển máy khác và không tự bật cửa sổ chiếm màn hình khi khởi động cùng máy.",
+    "Giảm tiêu thụ pin, CPU và lưu lượng mạng khi ứng dụng chạy nền dưới khay hệ thống hoặc thanh Menu Bar."
   ]
 }
